@@ -28,6 +28,6 @@ You can find more details about our idea in this [project presentation video](ht
 
 ### Sprint Planning & Deliveries
 Our project will be split into three sprints. Here you can see what we achieved in each one of them 
-- [Sprint 1](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%231-Delivery) _(20th of March to 23rd of April)_
-- [Sprint 2](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%232-Delivery) _(24th of April to 7th of May)_
-- [Sprint 3](https://git.chalmers.se/courses/dit113/2023/group-6/group-6/-/wikis/Sprint-%233-Delivery) _(8th of May to 21st of May)_
+- [Sprint 1](sprint-1) _(20th of March to 23rd of April)_
+- [Sprint 2](sprint-2) _(24th of April to 7th of May)_
+- [Sprint 3](sprint-3) _(8th of May to 21st of May)_
